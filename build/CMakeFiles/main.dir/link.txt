@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/main.dir/src/test/main.cpp.o CMakeFiles/main.dir/src/math_algo/math_algo.cpp.o -o main 

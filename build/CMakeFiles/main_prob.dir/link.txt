@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/main_prob.dir/src/test/main_prob.cpp.o CMakeFiles/main_prob.dir/src/math_prob/math_prob.cpp.o -o main_prob 
